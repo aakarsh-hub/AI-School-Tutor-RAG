@@ -1,0 +1,11 @@
+fastapi>=0.115.0
+uvicorn
+pydantic>=2,<3
+langchain
+langchain-openai
+langchain-community
+langchain-classic
+faiss-cpu
+python-dotenv
+openai
+numpy

@@ -1,0 +1,3 @@
+Pythagorean theorem: In a right triangle, a² + b² = c².
+Useful for calculating distances.
+Common example: 3-4-5 triangle.
