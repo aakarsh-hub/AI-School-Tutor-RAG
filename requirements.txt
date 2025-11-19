@@ -9,3 +9,4 @@ faiss-cpu
 python-dotenv
 openai
 numpy
+sentence-transformers==2.7.0
