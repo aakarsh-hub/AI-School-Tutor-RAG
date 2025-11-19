@@ -1,0 +1,5 @@
+Newton's First Law states that an object will remain at rest or continue to move at a constant velocity unless acted upon by an external force.
+
+Newton's Second Law states that Force = mass × acceleration.
+
+Newton's Third Law states that every action has an equal and opposite reaction.
